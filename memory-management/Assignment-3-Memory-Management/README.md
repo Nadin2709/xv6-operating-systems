@@ -1,6 +1,6 @@
 # Assignment-3-Memory-Management
 
-This repository contains my solution for Assignment 3 – Memory Management in the Operating Systems course. The assignment is based on the xv6-riscv teaching operating system.
+This folder contains my solution for Assignment 3 – Memory Management in the Operating Systems course. The assignment is based on the xv6-riscv teaching operating system.
 
 xv6 (RISC-V) -- Shared Memory and Multi-Process Logging
 Implementation of shared memory mechanisms and concurrent logging between multiple processes in xv6-riscv.
