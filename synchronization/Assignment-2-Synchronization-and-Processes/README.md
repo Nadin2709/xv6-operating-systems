@@ -1,6 +1,6 @@
 # Assignment-2-Synchronization-and-Processes
 
-This repository contains my solution for Assignment 2 – Synchronization and Processes in the Operating Systems course. The assignment is based on the xv6-riscv teaching operating system.
+This folder contains my solution for Assignment 2 – Synchronization and Processes in the Operating Systems course. The assignment is based on the xv6-riscv teaching operating system.
 
 xv6 (RISC-V) -- Synchronization Mechanisms
 Implementation of synchronization primitives and multi-process coordination mechanisms in xv6-riscv.
